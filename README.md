@@ -174,27 +174,15 @@ The following screenshots demonstrate the implementation and successful executio
 
 ### 1. CloudWatch Execution Logs
 
-![CloudWatch Logs](screenshots/01-cloudwatch-execution-logs.png)
-
 ### 2. AWS Lambda Function Overview
-
-![Lambda Function](screenshots/02-lambda-function-overview.png)
 
 ### 3. Amazon S3 Buckets
 
-![S3 Buckets](screenshots/03-s3-buckets.png)
-
 ### 4. Input Bucket – Uploaded Files
-
-![Input Bucket](screenshots/04-input-bucket-upload.png)
 
 ### 5. Output Bucket – Generated JSON Report
 
-![Output Bucket](screenshots/05-output-bucket-report.png)
-
 ### 6. IAM Roles Configuration
-
-![IAM Roles](screenshots/06-iam-roles.png)
 
 ## Skills and Learning Outcomes
 
